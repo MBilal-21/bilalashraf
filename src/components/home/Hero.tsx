@@ -26,7 +26,7 @@ export default function Hero() {
       >
         <p className="flex items-center gap-2 rounded-full bg-soft px-4 py-1.5 text-sm text-ink">
           <span className="size-2 shrink-0 animate-pulse rounded-full bg-live" />
-          {profile.openTo}
+          {profile.status}
         </p>
       </motion.div>
       <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 md:grid md:grid-cols-[1fr_auto_1fr] md:items-center md:gap-5">

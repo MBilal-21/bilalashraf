@@ -42,6 +42,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ id: st
         <div className="space-y-6">
           <div>
             <h1 className="font-display text-4xl font-bold uppercase tracking-tight text-ink md:text-6xl">{project.title}</h1>
+            {project.label && <p className="mt-2 text-sm uppercase tracking-wide text-accent">{project.label}</p>}
             <p className="mt-2 text-lg text-muted">{project.tech}</p>
           </div>
 

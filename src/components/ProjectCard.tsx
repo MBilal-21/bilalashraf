@@ -13,6 +13,7 @@ const ProjectCard = ({ project }: { project: Project }) => {
           <p className="font-display text-xl uppercase tracking-tight text-ink transition-colors group-hover:text-accent">
             {project.title}
           </p>
+          {project.label && <p className="text-xs uppercase tracking-wide text-accent">{project.label}</p>}
           <p className="text-sm text-muted">{project.tech}</p>
           {project.description && <p className="mt-2 text-sm text-ink/80">{project.description}</p>}
         </div>

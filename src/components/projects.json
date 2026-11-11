@@ -26,11 +26,12 @@
     "type": "ai_project",
     "featured": 2,
     "title": "Adversarial Defense in LLMs",
+    "label": "Final Year Project",
     "tech": "Python, DistilBERT, TinyLlama, QLoRA, Hugging Face",
     "img": "/assets/projects-images/adversarial-defense.svg",
     "liveLink": "https://mbilal-72-adversarial-defense-llm.hf.space",
     "githubLink": "https://github.com/MBilal-21/fyp-layered-defense",
-    "description": "A three-layer pipeline that detects harmful prompts, built for my final year project and deployed as a public demo.",
+    "description": "A three-layer pipeline that detects harmful prompts, deployed as a public demo.",
     "fullDescription": "A defense pipeline that detects harmful content in three layers. I kept the models small enough to deploy as a public demo on Hugging Face Spaces.",
     "featuresTitle": "The three layers",
     "features": [
@@ -61,10 +62,11 @@
     "type": "iot_project",
     "featured": 4,
     "title": "ProtectHer Smart Safety System",
+    "label": "Built for a university project team",
     "tech": "ESP32, Kotlin, Firebase, Cloudinary",
     "githubLink": "https://github.com/MBilal-21/ProtecHer-Smart-Safety-Band-FYP",
     "description": "A smart safety band and Android app that sends live alerts, GPS location and SOS notifications.",
-    "fullDescription": "A final year project with an end-to-end data path. An ESP32 device captures sensor and image data and syncs it to Firebase in real time. Images are stored in Cloudinary. The Android app, built in Kotlin, receives live alerts, tracks GPS location, sends SOS notifications to chosen contacts, and runs emotion detection on the device.",
+    "fullDescription": "An end-to-end data path from device to phone. An ESP32 device captures sensor and image data and syncs it to Firebase in real time. Images are stored in Cloudinary. The Android app, built in Kotlin, receives live alerts, tracks GPS location, sends SOS notifications to chosen contacts, and runs emotion detection on the device.",
     "features": [
       "ESP32 device syncing sensor and image data to Firebase in real time",
       "Image storage in Cloudinary",
@@ -171,7 +173,7 @@
       }
     ],
     "description": "An Android acne-detection app that runs the full skin-analysis pipeline on the device.",
-    "fullDescription": "An Android acne-detection app that runs the full skin-analysis pipeline on the device. Built in Kotlin, with a Codemagic CI/CD pipeline that runs builds and unit tests automatically.",
+    "fullDescription": "An Android acne-detection app, built in Kotlin, that runs the full skin-analysis pipeline on the device.",
     "features": [
       "Take a photo or pick one from the gallery, then analyze it with one tap",
       "Detects five acne types: blackheads, whiteheads, papules, pustules and cysts",

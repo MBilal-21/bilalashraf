@@ -8,7 +8,7 @@ import ProjectVisual from "@/components/ProjectVisual";
 import { featuredProjects, plainTitle } from "@/components/projectData";
 import Accordion from "./Accordion";
 import { Counter, Reveal } from "./motion";
-import { awards, certifications, experience, faqs, insights, profile, services, showInsights, socials, stats } from "./content";
+import { awards, certifications, experience, faqs, insights, profile, publications, services, showInsights, socials, stats, techStack } from "./content";
 
 export function SectionHeading({ title, text }: { title: string; text?: string }) {
   return (
@@ -36,7 +36,7 @@ export function Services() {
       <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-2">
         <SectionHeading
           title="What I can do for you"
-          text="I build web platforms, AI integrations and websites that are fast, reliable and easy to maintain."
+          text="I build full-stack web apps and connect AI to the data your business already has."
         />
         <Reveal delay={0.1}>
           <Accordion
@@ -142,6 +142,7 @@ export function Projects() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 flex flex-col items-center p-6 text-center text-white md:p-12">
                     <span className="rounded-full bg-accent px-3 py-1 text-xs text-on-accent">{p.tech}</span>
+                    {p.label && <span className="mt-3 text-xs uppercase tracking-wide text-white/70">{p.label}</span>}
                     <h3 className="mt-4 font-display text-4xl leading-none font-bold uppercase tracking-tight md:text-6xl">
                       {plainTitle(p.title)}
                     </h3>
@@ -180,7 +181,7 @@ export function Experience() {
   return (
     <section id="experience" className="px-4 py-20 md:px-10 md:py-28">
       <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-[1fr_1.4fr]">
-        <SectionHeading title="Experience" text="Full-time product work since June 2026, and client projects before that." />
+        <SectionHeading title="Experience" text="Product work at Afflix Media since June 2026, with research and client projects before that." />
         <div className="flex flex-col gap-6">
           {experience.map((job, i) => (
             <Reveal key={job.role} delay={i * 0.1}>
@@ -191,9 +192,13 @@ export function Experience() {
                     {job.company && (
                       <>
                         {", "}
-                        <a href={job.companyHref} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
-                          {job.company}
-                        </a>
+                        {job.companyHref ? (
+                          <a href={job.companyHref} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
+                            {job.company}
+                          </a>
+                        ) : (
+                          <span className="text-accent">{job.company}</span>
+                        )}
                       </>
                     )}
                   </h3>
@@ -218,6 +223,66 @@ export function Experience() {
               </article>
             </Reveal>
           ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function Publications() {
+  return (
+    <section id="publications" className="px-4 py-20 md:px-10 md:py-28">
+      <div className="mx-auto max-w-7xl">
+        <SectionHeading title="Publications" />
+        <Reveal>
+          <ul className="mt-12 divide-y divide-line border-y border-line">
+            {publications.map((p) => (
+              <li key={p.href} className="flex flex-col gap-3 py-6 md:flex-row md:items-start md:justify-between md:gap-10">
+                <p className="text-sm leading-relaxed text-muted md:text-base">
+                  {p.authorsBefore}
+                  <strong className="font-semibold text-ink">{p.authorSelf}</strong>
+                  {p.authorsAfter}, &ldquo;<span className="text-ink">{p.title}</span>,&rdquo; <em>{p.venue}</em>
+                </p>
+                <a
+                  href={p.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="shrink-0 text-sm font-semibold text-ink underline-offset-4 hover:text-accent hover:underline"
+                >
+                  DOI ↗
+                </a>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+      </div>
+    </section>
+  );
+}
+
+export function TechStack() {
+  const pill = "rounded-full bg-soft px-3 py-1 text-xs text-ink";
+  return (
+    <section id="tech-stack" className="px-4 py-20 md:px-10 md:py-28">
+      <div className="mx-auto max-w-7xl">
+        <SectionHeading title="Tech stack" />
+        <div className="mt-12 grid gap-10 md:grid-cols-2">
+          <Reveal>
+            <h3 className="font-display text-xl uppercase tracking-wide text-muted">Main</h3>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {techStack.main.map((t) => (
+                <span key={t} className={pill}>{t}</span>
+              ))}
+            </div>
+          </Reveal>
+          <Reveal delay={0.1}>
+            <h3 className="font-display text-xl uppercase tracking-wide text-muted">Also</h3>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {techStack.also.map((t) => (
+                <span key={t} className={pill}>{t}</span>
+              ))}
+            </div>
+          </Reveal>
         </div>
       </div>
     </section>

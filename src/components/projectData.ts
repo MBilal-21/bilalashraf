@@ -4,6 +4,8 @@ export type Project = {
   id: string;
   type: string;
   title: string;
+  /** Short context line shown with the title, e.g. "Final Year Project". */
+  label?: string;
   tech: string;
   img?: string;
   /** Position on the home page. Projects without it only appear on /projects. */

@@ -16,10 +16,26 @@ const antonio = Antonio({
   weight: ["400", "700"],
 });
 
+const siteTitle = "Software Engineer | React, TypeScript, Next.js, Supabase | AI Integrations (MCP)";
+const siteDescription =
+  "Bilal Ashraf, software engineer. I build and run production web platforms, and connect AI (Claude, MCP) to real business data.";
+
 export const metadata: Metadata = {
-  title: "Bilal Ashraf | Full-Stack Software Engineer",
-  description:
-    "Bilal Ashraf, full-stack software engineer from Pakistan building web platforms and AI integrations with React, TypeScript, Next.js and Supabase.",
+  metadataBase: new URL("https://bilalashraf.vercel.app"),
+  title: siteTitle,
+  description: siteDescription,
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "Bilal Ashraf",
+    title: siteTitle,
+    description: siteDescription,
+  },
+  twitter: {
+    card: "summary",
+    title: siteTitle,
+    description: siteDescription,
+  },
 };
 
 export default function RootLayout({

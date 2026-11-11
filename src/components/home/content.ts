@@ -2,12 +2,11 @@
 
 export const profile = {
   name: "Bilal Ashraf",
-  role: ["FULL-STACK", "ENGINEER"],
-  intro:
-    "Full-stack software engineer from Pakistan building web platforms and AI integrations with React, TypeScript, Next.js and Supabase.",
-  openTo: "Open to full-time full-stack and AI engineering roles.",
+  role: ["SOFTWARE", "ENGINEER"],
+  intro: "I build and run production web platforms, and connect AI (Claude, MCP) to real business data.",
+  status: "Taking select freelance projects",
   about:
-    "I'm Bilal, a full-stack software engineer with a BS in Information Technology. I own a live internal platform at Afflix Media used by 30+ employees, plus external clients and creators. I also run its self-hosted infrastructure and built a custom MCP server that connects it to Claude. Outside work I build LLM, Android and IoT projects.",
+    "I'm a software engineer with a BS in Information Technology from the University of Sargodha (CGPA 3.51). At Afflix Media I own the internal platform used daily by 30+ employees, clients and creators. It's built with React, TypeScript and Supabase and self-hosted on a VPS with Coolify. I also built an MCP server that lets Claude read and add records in the company's live data. Before that I worked 8 months as a research assistant building an IoT testbed for a PhD study, which led to a peer-reviewed paper I co-authored, and I delivered freelance web projects for clients.",
   email: "bilalm3313@gmail.com",
   whatsapp: "https://wa.me/message/2YBTYHJJN6XZE1",
   location: "Pakistan",
@@ -28,63 +27,85 @@ export const socials = [
 
 export const services = [
   {
-    title: "Web Development",
-    text: "Responsive, fast-loading websites and web apps built with React and Next.js.",
-    tags: ["React", "Next.js", "Tailwind CSS"],
+    title: "Full-Stack Web Apps",
+    text: "React, Next.js, TypeScript, Supabase. Internal tools, dashboards, client portals with role-based access.",
+    tags: ["React", "Next.js", "TypeScript", "Supabase"],
   },
   {
-    title: "AI Chatbots & Tools",
-    text: "Custom chatbots and AI-powered tools that answer questions, automate tasks and plug into your existing systems.",
-    tags: ["Python", "MCP", "RAG"],
-  },
-  {
-    title: "Full-Stack Platforms",
-    text: "Internal platforms with role-based access, backed by Supabase and run on self-hosted infrastructure.",
-    tags: ["Supabase", "TypeScript", "Self-hosted infrastructure"],
-  },
-  {
-    title: "WordPress Sites",
-    text: "Custom WordPress setups that are easy for you to update and quick for your visitors to load.",
-    tags: ["WordPress", "SEO", "Performance"],
-  },
-  {
-    title: "Generative Engine Optimization",
-    text: "Content and structure tuned so your business shows up in AI search tools like ChatGPT, Gemini and Perplexity.",
-    tags: ["GEO", "Content", "Analytics"],
+    title: "AI Integrations",
+    text: "Connect Claude or other LLMs to your business data with MCP servers, chatbots and AI tools.",
+    tags: ["Claude", "MCP", "Chatbots"],
   },
 ];
 
 export const stats = [
-  { value: 2, suffix: "+", label: "Years of Experience" },
+  { value: 1, suffix: "+", label: "Year of Experience" },
   { value: 10, suffix: "+", label: "Projects Completed" },
   { value: 3, suffix: "", label: "Clients Served" },
 ];
 
-export const experience = [
+type ExperiencePoint = string | { name: string; href: string; text: string };
+
+export const experience: {
+  role: string;
+  company?: string;
+  companyHref?: string;
+  period: string;
+  mode: string;
+  points: ExperiencePoint[];
+}[] = [
   {
     role: "Full-Stack Web Developer",
     company: "Afflix Media",
     companyHref: "https://afflixmedia.com/",
-    period: "June 2026 to present",
+    period: "June 2026 – Present",
     mode: "Onsite",
     points: [
-      "Own and maintain the internal platform used daily by 30+ employees, with clients viewing reports and creators signing contracts. Built with React, TypeScript and Supabase.",
-      "Ship new features and fix production bugs on a live system with separate access for employees, clients and creators.",
-      "Run a self-hosted Supabase and other web and MCP applications on a Hostinger VPS, deployed through Coolify.",
-      "Built a custom MCP server that lets Claude read and add records in the self-hosted Supabase, connected to the team's communication channel.",
+      "Own and maintain the internal platform (React, TypeScript, Supabase) used daily by 30+ employees, plus external clients who view reports and creators who complete contract signing.",
+      "Build new features and fix production bugs on a live system with separate access for employees, clients and creators.",
+      "Run a self-hosted Supabase (Postgres, auth, storage) and other web and MCP applications on a Hostinger VPS, deployed and managed through Coolify.",
+      "Built a custom MCP server for the self-hosted Supabase that lets Claude read and add records in natural language, and connected it to the team's communication channel.",
+    ],
+  },
+  {
+    role: "Research Assistant (IoT)",
+    company: "PhD Research Project, University of Sargodha",
+    period: "October 2025 – June 2026",
+    mode: "Part-time",
+    points: [
+      "Designed and built a distributed IoT testbed with Raspberry Pi and ESP32 sensor nodes for a PhD researcher's study.",
+      "Wrote the data-collection script that logged real-time sensor readings to CSV across three environments, and set it to start automatically on boot so logging resumed on its own after power cuts.",
     ],
   },
   {
     role: "Freelance Web Developer",
-    period: "May 2024 to October 2025",
-    mode: "Remote",
+    period: "May 2024 – October 2025",
+    mode: "Remote, project-based",
     points: [
-      { name: "Falafel Kabob", href: "https://falafel-kabob.vercel.app/", text: "Laravel restaurant app built from Figma designs, with a dynamic menu, cart and checkout." },
-      { name: "Majesticon", href: "https://www.majesticon.co.uk/", text: "WordPress site deployed on Hostinger, with a projects page and a WhatsApp contact widget." },
-      { name: "Seraphic Medium", href: "http://seraphicmedium.com/", text: "WordPress marketing site with an SEO-friendly structure and lead-capture forms." },
+      { name: "Falafel Kabob (Oct 2025)", href: "https://falafel-kabob.vercel.app/", text: "turned Figma designs into a Laravel restaurant web app with a dynamic menu, cart and checkout." },
+      { name: "Majesticon, UK (Oct 2025)", href: "https://www.majesticon.co.uk/", text: "deployed a WordPress site on Hostinger, fixed every pre-launch bug, built the /projects page and added a WhatsApp widget." },
+      { name: "Seraphic Medium (May 2024)", href: "http://seraphicmedium.com/", text: "designed and launched a marketing agency site with an SEO-friendly structure and lead-capture forms." },
     ],
   },
 ];
+
+// Authors are split around the site owner's name so it can be shown in bold.
+export const publications = [
+  {
+    authorsBefore: "M. Abbas, H. Ijaz, M. Fahad, B. Jamil, ",
+    authorSelf: "B. Ashraf",
+    authorsAfter: ", K. Munir",
+    title:
+      "H-RADIS: An Adaptive Edge-Centric Lightweight Framework for Real-Time Multi-Stream Anomaly Detection in Smart Building IoT Systems",
+    venue: "Proceedings of the Pakistan Academy of Sciences: A. Physical and Computational Sciences, vol. 63, no. 3, 2026.",
+    href: "https://doi.org/10.53560/PPASA(63-3)720",
+  },
+];
+
+export const techStack = {
+  main: ["React", "TypeScript", "Next.js", "Supabase", "MCP", "Node.js", "PostgreSQL", "Tailwind CSS", "Python", "GitHub Actions", "Vercel", "Coolify"],
+  also: ["Laravel", "WordPress", "MongoDB", "Firebase", "Kotlin", "ESP32", "Raspberry Pi"],
+};
 
 export const certifications = [
   {
@@ -120,24 +141,24 @@ export const awards = [
 
 export const faqs = [
   {
-    q: "What kind of projects do you take on?",
-    a: "Business websites, web apps, WordPress sites and AI tools such as chatbots or content analyzers. If you're not sure your idea fits, just ask.",
+    q: "What projects do you take on?",
+    a: "Web apps, internal tools and client portals (React, Next.js, Supabase), and AI integrations that connect Claude or other LLMs to your business data.",
   },
   {
-    q: "How long does a website take?",
-    a: "A simple landing page usually takes about a week. Larger sites and web apps take a few weeks, depending on the number of pages and features.",
+    q: "How long does a project take?",
+    a: "It depends on scope. After a short call I send a fixed timeline before any work starts.",
   },
   {
     q: "What do you need from me to start?",
-    a: "A short description of your goals, any content you already have (text, images, logo) and examples of sites you like.",
+    a: "A short description of the problem, who will use it, any designs or existing systems, and access to the tools it needs to connect to.",
   },
   {
-    q: "Can you add an AI chatbot to my existing site?",
-    a: "Yes. I can build a chatbot trained on your own content and add it to most sites, including WordPress and React.",
+    q: "Can you add an AI chatbot or assistant to my existing site or app?",
+    a: "Yes. I can connect it to your own data (database, docs, CRM) so it answers from your information, not generic web knowledge.",
   },
   {
-    q: "Do you help after the site is launched?",
-    a: "Yes. I can handle updates, fixes and new features after launch, either per task or as ongoing support.",
+    q: "Do you offer support after launch?",
+    a: "Yes. Bug fixes for 3 months after launch are included, and ongoing support is available by agreement.",
   },
 ];
 

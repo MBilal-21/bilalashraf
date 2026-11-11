@@ -76,7 +76,7 @@ export default function ContactForm() {
                     </div>
                     <div className="absolute -top-4 -right-2 md:-right-4 flex items-center gap-2 rounded-full bg-soft px-3 py-1.5 text-xs text-ink shadow-lg">
                         <span className="size-2 animate-pulse rounded-full bg-live" />
-                        Available for work
+                        {profile.status}
                     </div>
                     <motion.div
                         animate={{ rotate: [0, 18, -8, 18, 0] }}

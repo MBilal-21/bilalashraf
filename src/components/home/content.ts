@@ -4,7 +4,7 @@ export const profile = {
   name: "Bilal Ashraf",
   role: ["SOFTWARE", "ENGINEER"],
   intro: "I build and run production web platforms, and connect AI (Claude, MCP) to real business data.",
-  status: "Taking select freelance projects",
+  status: "Based in Pakistan · Working remotely",
   about:
     "I'm a software engineer with a BS in Information Technology from the University of Sargodha (CGPA 3.51). At Afflix Media I own the internal platform used daily by 30+ employees, clients and creators. It's built with React, TypeScript and Supabase and self-hosted on a VPS with Coolify. I also built an MCP server that lets Claude read and add records in the company's live data. Before that I worked 8 months as a research assistant building an IoT testbed for a PhD study, which led to a peer-reviewed paper I co-authored, and I delivered freelance web projects for clients.",
   email: "bilalm3313@gmail.com",

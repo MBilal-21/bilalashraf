@@ -18,17 +18,6 @@ export default function Hero() {
 
   return (
     <section ref={ref} id="home" className="relative overflow-hidden px-4 pt-32 pb-20 md:px-10 md:pt-44 md:pb-32">
-      <motion.div
-        initial={{ opacity: 0, y: -10 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, delay: 0.4, ease }}
-        className="mx-auto mb-10 flex max-w-7xl justify-center text-center md:mb-24"
-      >
-        <p className="flex items-center gap-2 rounded-full bg-soft px-4 py-1.5 text-sm text-ink">
-          <span className="size-2 shrink-0 animate-pulse rounded-full bg-live" />
-          {profile.status}
-        </p>
-      </motion.div>
       <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 md:grid md:grid-cols-[1fr_auto_1fr] md:items-center md:gap-5">
         {/* Left word */}
         <motion.div style={{ x: leftX }} className="relative order-2 self-start md:order-none md:self-auto md:justify-self-end">
